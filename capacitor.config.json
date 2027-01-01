@@ -1,0 +1,6 @@
+{
+  "appId": "com.dreamcraft.world",
+  "appName": "DreamCraft World",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
